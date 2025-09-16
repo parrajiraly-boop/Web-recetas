@@ -1,0 +1,58 @@
+/* ====== Estilos generales ====== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdfdfd;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1, h2, h3, h4 {
+    color: #2c3e50;
+}
+
+img {
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+/* ====== Menú de navegación ====== */
+nav {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.menu li {
+    display: inline;
+}
+
+.menu a {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    color: white;
+}
+
+/* Colores por sección */
+.menu a:nth-child(1) { background-color: #e67e22; }  /* naranja - carnes */
+.menu a:nth-child(2) { background-color: #27ae60; }  /* verde - verduras */
+.menu a:nth-child(3) { background-color: #9b59b6; }  /* morado - frutas exóticas */
+.menu a:nth-child(4) { background-color: #2980b9; }  /* azul - menú principal */
+
+/* Hover */
+.menu a:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}

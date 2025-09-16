@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Recetas de mi País</title>
+    <!-- Llamar al archivo CSS externo -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>     
+    <header>
+        <h1>La Cocina Colombiana</h1>
+        <h4>Una apuesta a la cultura colombiana</h4>
+    </header>
+
+    <img src="productos/cocina/mujer-cocinando.jpg" alt="Mujer colombiana cocinando">
+
+    <details>
+        <summary>Haz clic para ver la descripción</summary>
+        <p>
+            La gastronomía colombiana es un viaje de colores, aromas y sabores que abrazan el alma, uniendo tradición y diversidad en cada plato.
+        </p>
+    </details>
+
+        <h2>Páginas de navegación</h2>
+<nav> <ul class="menu"> <li><a href="/enlaces/con_carnes.html">Con Carnes</a></li> <li><a href="/enlaces/con_verduras.html">Con Verduras</a></li> <li><a href="/enlaces/con_frutas_exoticas.html">Con Frutas Exóticas</a></li> </ul> </nav>
+
+<br>
+
+<!-- Nuevo formulario -->
+    <section>
+        <h2>Contáctanos</h2>
+        <p>
+            Calle 12 No. 30-54 Barrio el Barsal / Villavicencio, Meta
+        </p>
+        <form id="contacto-form">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" name="correo" required>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+        <p id="mensaje-estado"></p>
+    </section>
+
+    <footer>
+        &copy; 2025 Recetas de mi País | Todos los derechos reservados
+    </footer>
+    <br>
+</body>
+</html>
